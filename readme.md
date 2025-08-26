@@ -16,7 +16,7 @@ loldle website works, and making this website fun and unique it its own way. I h
 
 ## How To Play?!?
 
-3. Open your browser and go to `https://ryanbrosius.com/ReZerodle/` to launch the website.
+3. Open your browser and go to `https://ryanbrosius.com/ReZerodle/` to launch the website. (THIS IS THE ORIGINAL WEBSITE)
 
 4. Enjoy playing the game!!
 
@@ -24,6 +24,6 @@ loldle website works, and making this website fun and unique it its own way. I h
 ![Screenshot](https://i.imgur.com/ZAMt4UK.png)
 ![Screenshot](https://i.imgur.com/iHcCs4L.png)
 
-showAnswer() - Mostra a resposta atual
-newGame() - Força nova partida
-gameStatus() - Mostra status detalhado da partida
+- showAnswer() - Mostra a resposta atual
+- newGame() - Força nova partida
+- gameStatus() - Mostra status detalhado da partida
